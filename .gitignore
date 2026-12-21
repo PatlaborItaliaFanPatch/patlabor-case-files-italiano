@@ -1,0 +1,2 @@
+# Pacchetto da caricare come asset della GitHub Release, non da versionare nel repository
+release/*.zip

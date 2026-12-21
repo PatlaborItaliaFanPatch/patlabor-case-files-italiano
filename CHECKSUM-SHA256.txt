@@ -1,0 +1,2 @@
+4726b9b9274a9d1ba6012bb1ae3a2a15ac87cc7912b2715d1123bc65ea003bde  release/PATLABOR-Case-Files-Italiano-v1.zip
+11737e80cd8af05c78cd5422c214ba251910e9a6e932a5ea1c15350b2c4559e9  Patlabor-Windows_P.pak (contenuto nello ZIP)
